@@ -2,6 +2,9 @@
 
 [English](README.md) · [仓库首页](../README.zh-CN.md) · [Python 定义](confluence.py) · [有限核验](check.py)
 
+> [!IMPORTANT]
+> **对所有 $n\ge1024$，原程序都不停机。** [有限表反证见此](nontermination.zh-CN.md)。下文和代码保留原始规则。
+
 在每张普通二进制 Laver 表里，逐轮加入一对行。可选的高度随闭包扩大而增加，每一步却必须严格下降。有没有办法走完全部轮次，一直不低于指定高度？
 
 **Laver Confluence** 记作 $\mathrm{LC}$，返回第一张做不到这一点的表的阶数。名称中的 Confluence 指各对中的第一行把不同的起始高度送到同一个高度。此前研究中称为 *Pair*。
@@ -48,7 +51,7 @@ $$
 * [等价原理](embeddings.zh-CN.md)用临界点的选择描述全停，分别给出 I3 背景下的秩嵌入版本和 ZFC 中的代数版本。
 * [算术反射推导](reflection.zh-CN.md)考察全停对含有一枚 super Reinhardt 基数的理论意味着什么，并列明所依赖的有限解释条件。
 
-**开放问题**　是否对每个正整数 $n$ 都有一张通过的表？
+**开放问题**　最小的没有通过表的输入是多少？由[投影论证](finite.zh-CN.md)，能通过的输入构成初段。
 
 ## 运行
 

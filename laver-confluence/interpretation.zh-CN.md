@@ -1,5 +1,8 @@
 # [从每轮的两行到秩模型引理的条件](interpretation.md)
 
+> [!NOTE]
+> [有限表反证](nontermination.zh-CN.md)已经排除任意大输入都有通过表的可能。这里保留早期条件推导。
+
 [English](interpretation.md) · [定义](README.zh-CN.md) · [有限表恒等式](finite.zh-CN.md) · [秩模型引理与反射](reflection.zh-CN.md)
 
 本篇记录怎样尝试使用 Zhiqiu Cao 的[统一算术反射手稿](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-en/09_Yarn_Function_Totality_and_Uniform_Arithmetical_Reflection.pdf)。下文的曹稿节号指 2026 年 12 月 27 日英文版。另见[有限标签和图的说明](https://github.com/hzyhhzy/laver-table-results/blob/main/blty/reflection.md)第 6 至 8 节和第 10 节。这些材料处理的输入和本程序有区别。下文专门推导 Laver Confluence 每轮两行的情形。

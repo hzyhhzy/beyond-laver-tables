@@ -2,6 +2,9 @@
 
 [中文](README.zh-CN.md) · [Repository](../README.md) · [Python](confluence.py) · [Checks](check.py)
 
+> [!IMPORTANT]
+> **The original search never halts for $n\ge1024$.** [Finite proof](nontermination.md). The program below retains its original rule.
+
 In each ordinary binary Laver table, build a sequence of pairs of rows. Each new pair gives more choices for the next step of a strictly descending sequence. Can the sequence stay above a designated height for the entire run?
 
 **Laver Confluence**, written $\mathrm{LC}$, returns the first table exponent for which the answer is **no**. The name refers to the first row of each pair. These rows move different starting heights to one common height. The working name was *Pair*.
@@ -48,7 +51,7 @@ The bound first falls below $2$ on the second step. Thus $\mathrm{LC}(1)=3$.
 * [An equivalent principle](embeddings.md) describes totality by successive choices of critical points. It has both a rank-embedding formulation under I3 and an algebraic formulation in ZFC.
 * [A reflection argument](reflection.md) studies the consequences of totality for a theory with a super Reinhardt cardinal. The argument identifies the additional finite-interpretation assumptions it uses.
 
-**Open question.** Does every positive $n$ admit a passing table?
+**Open question.** What is the first input with no passing table? By [projection](finite.md), the inputs that do pass form an initial segment.
 
 ## Running the definition
 

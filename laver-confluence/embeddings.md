@@ -4,7 +4,7 @@
 
 Start at the $d$-th point of a critical sequence. At each step, remove the last pair of generators and go up to the least critical point above the current one that the remaining generators can produce. After $d-1$ steps, call the result $\rho_d$.
 
-**Can this process advance arbitrarily many places along the original critical sequence?** Under I3, this question is exactly the totality problem for Laver Confluence. Section 4 gives an equivalent existence statement in ZFC using only increasing maps of the natural numbers. Both formulations leave the answer open.
+**Can this process advance arbitrarily many places along the original critical sequence?** No. Combining the equivalence below with the [finite nontermination proof](nontermination.md) gives $\rho_d\le\kappa_{d+1023}$ for every $d\ge1$ under I3. The equivalent existence statement of section 4, using only increasing maps of the natural numbers, is false in ZFC.
 
 ## 1. A formulation under I3
 

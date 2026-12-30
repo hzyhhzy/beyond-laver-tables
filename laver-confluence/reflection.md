@@ -1,5 +1,8 @@
 # [A conditional reflection lower bound](reflection.zh-CN.md)
 
+> [!NOTE]
+> This earlier argument assumes totality. The [finite proof](nontermination.md) refutes that premise. No inconsistency of the target theory follows.
+
 [中文](reflection.zh-CN.md) · [Definition](README.md) · [Finite bounds](finite.md) · [Equivalent principle](embeddings.md) · [Finite interpretation](interpretation.md)
 
 The numerical results in this repository use only finite tables. This note asks a different question. **If Laver Confluence is total, what can one infer about proofs in a strong set theory?**
@@ -117,4 +120,4 @@ The structure $\mathcal S=(V_\mu,\mathcal P(V_\mu),\in)$ satisfies the required 
 
 Assume now the [finite interpretation and witness recovery](interpretation.md). Transfer the given proof, formula and numerical inputs to the work model using their numeral codes. Its set satisfaction relation for $\mathcal S$ validates each proof line by induction. The resulting arithmetic witness is a natural number of the work model. Recover an external witness by putting its name, a bounded verification certificate and the numeral chains for the input in one finite realization. This is the step that requires the arithmetic part of the interpretation. Merely knowing that the work model has some internal witness would not suffice.
 
-With this uniform recovery we obtain (1). A proof of $P$ in $T$ would now give $T$ a proof of its own consistency by applying reflection to a contradiction. Gödel's second incompleteness theorem excludes this if $T$ is consistent. The argument leaves open whether $P$ holds.
+With this uniform recovery we obtain (1). A proof of $P$ in $T$ would now give $T$ a proof of its own consistency by applying reflection to a contradiction. Gödel's second incompleteness theorem excludes this if $T$ is consistent. The separate [finite proof](nontermination.md) settles $P$ directly.

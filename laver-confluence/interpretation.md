@@ -1,5 +1,8 @@
 # [From the two rows to the rank-model hypotheses](interpretation.zh-CN.md)
 
+> [!NOTE]
+> The [finite nontermination proof](nontermination.md) rules out passing tables at arbitrarily large inputs. This note records the earlier conditional argument.
+
 [中文](interpretation.zh-CN.md) · [Definition](README.md) · [Finite identities](finite.md) · [Rank lemma and reflection](reflection.md)
 
 This note records the proposed use of Zhiqiu Cao's [manuscript on uniform arithmetical reflection](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-en/09_Yarn_Function_Totality_and_Uniform_Arithmetical_Reflection.pdf). Section numbers below refer to the English version dated 27 December 2026. See also [the exposition of finite labels and whole graphs](https://github.com/hzyhhzy/laver-table-results/blob/main/blty/reflection.md), sections 6–8 and 10. Those sources treat other inputs to the construction. The two-row calculation below is specific to Laver Confluence.
